@@ -17,7 +17,7 @@
         "ext-intl": "*",
         "ext-mbstring": "*",
         "guzzlehttp/guzzle": "^7.0 || ^6.0",
-        "psr/cache": "^1.0 || ^2.0",
+        "psr/cache": "^1.0 || ^2.0 || ^3.0",
         "symfony/event-dispatcher": "^7.0 || ^6.4 || ^5.4",
         "psr/log": "^1.0 || ^2.0 || ^3.0",
         "guzzlehttp/promises": "^1.3",
